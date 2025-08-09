@@ -32,7 +32,7 @@ function getPermissions(role: Role): string[] {
         case "Guest":
             return ["read"];
         default: {
-            return undefined
+            return [""]
         }
     }
 
@@ -40,4 +40,4 @@ function getPermissions(role: Role): string[] {
 
 console.log(getPermissions(Role.Admin));
 console.log(getPermissions(Role.User));
-console.log(getPermissions('Rolesdfsdt'));
+
