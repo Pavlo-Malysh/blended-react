@@ -21,12 +21,9 @@
 
 // Контейнер має підтримувати тільки один тип елементів.
 
-interface Container {
-    items: [];
-    addItem: (item: number) => void;
-    getItem: () => number;
+interface Container<T> {
+    items: T[];
+    addItem: (item: T) => void;
+    getItem: (index: number) => T | undefined;
 }
-
-const numberContainer = [1, 2, 3, 4, 5, 6, 7, 8, 8, 9, 0];
-const stringContainer = ['wewe', 'rwer', 'gf']
 
